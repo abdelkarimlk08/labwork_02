@@ -1,0 +1,5 @@
+Patient : Ahmed
+Age : 28
+Medical Report : General .
+examination completed.
+Result : Normal.
